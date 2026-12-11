@@ -134,6 +134,7 @@ HTML_TEMPLATE = """
       flex-wrap: wrap;
       gap: 0.75rem;
       align-items: center;
+      margin-bottom: 1.5rem;
     }
     button {
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
@@ -151,6 +152,16 @@ HTML_TEMPLATE = """
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 0.84rem;
       color: var(--green);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      color: var(--muted);
     }
   </style>
 </head>
@@ -189,6 +200,11 @@ HTML_TEMPLATE = """
       <button onclick="checkHealth()">Probar endpoint /health</button>
       <span id="health-result"></span>
     </div>
+
+   <footer>
+      <span>Desarrollado por <strong>Angel Sanchez</strong> · <strong>2025-1039</strong></span>
+      <span>Software Development · ITLA</span>
+    </footer>
   </main>
 
   <script>
